@@ -18,8 +18,8 @@
   --fw:   #F4F4F0;
   --fs:   #A0A097;
   --fh:   #777770;
-  --red:  #E8002D;
-  --red2: rgba(232,0,45,0.08);
+  --red:  #FFFFFF;   /* 강조색(구 빨강) → 화이트 */
+  --red2: rgba(255,255,255,0.08);
   --sans: 'Noto Sans KR',sans-serif;
   --mono: 'DM Mono',monospace;
   --disp: 'Bebas Neue',sans-serif;
@@ -145,7 +145,7 @@ body{background:var(--bg);color:var(--fw);font-family:var(--sans);overflow-x:hid
   content:'GAME\AUXUI';
   position:absolute;right:-40px;top:50%;transform:translateY(-50%);
   font-family:var(--disp);font-size:260px;line-height:0.85;
-  color:transparent;-webkit-text-stroke:1px rgba(232,0,45,0.05);
+  color:transparent;-webkit-text-stroke:1px rgba(255,255,255,0.05);
   pointer-events:none;letter-spacing:0.04em;white-space:pre;
   text-align:right;
 }
@@ -163,9 +163,9 @@ body{background:var(--bg);color:var(--fw);font-family:var(--sans);overflow-x:hid
 .hero-apply-co{color:var(--fs);}
 .hero-apply-role{color:var(--red);}
 
-.hero-name{font-family:var(--disp);font-size:128px;letter-spacing:0.02em;color:var(--fw);line-height:0.88;margin-bottom:8px;}
+.hero-name{font-family:var(--disp);font-size:128px;font-weight:700;letter-spacing:0.02em;color:var(--fw);line-height:0.88;margin-bottom:8px;}
 .hero-en{font-size:10px;color:var(--fh);letter-spacing:0.3em;text-transform:uppercase;font-family:var(--mono);margin-bottom:44px;}
-.hero-tl{font-size:22px;font-weight:500;color:var(--fw);line-height:1.5;margin-bottom:10px;}
+.hero-tl{font-size:22px;font-weight:700;color:var(--fw);line-height:1.5;margin-bottom:10px;}
 .hero-sub{font-size:13px;color:var(--fs);line-height:1.95;font-weight:300;margin-bottom:44px;max-width:500px;}
 .hero-meta{display:flex;align-items:center;gap:20px;}
 .hero-plats{display:flex;align-items:center;}
@@ -203,7 +203,7 @@ body{background:var(--bg);color:var(--fw);font-family:var(--sans);overflow-x:hid
 /* ══════════════════
    HIGHLIGHTS
 ══════════════════ */
-.hl-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--b);margin-top:52px;}
+.hl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--b);margin-top:52px;}
 .hl-card{
   background:var(--bg);padding:32px 26px;
   display:flex;flex-direction:column;gap:16px;
@@ -394,7 +394,6 @@ footer{
     <a href="#proj-a"     class="gnb-btn">오디션</a>
     <a href="#proj-b"     class="gnb-btn">퍼즐오디션</a>
     <a href="#eclipsera"  class="gnb-btn">Eclipsera</a>
-    <a href="#gogal"      class="gnb-btn">고깔모자</a>
     <a href="#sidaelog"   class="gnb-btn">시대log</a>
   </div>
 </nav>
@@ -497,8 +496,8 @@ footer{
 <section id="highlights" class="sec">
   <div class="sec-num fi">02</div>
   <div class="eyebrow fi">Highlights — 핵심 성과</div>
-  <div class="disp fi" style="font-size:60px;">숫자로 보는<br>4개의 프로젝트</div>
-  <div class="body fi" style="margin-top:20px;max-width:520px;">실무 프로젝트 2개 · 개인 프로젝트 2개 — 각 작업에서 만든 가장 중요한 결과만 모았어요. 카드를 클릭하면 해당 프로젝트로 이동해요.</div>
+  <div class="disp fi" style="font-size:60px;">숫자로 보는<br>3개의 프로젝트</div>
+  <div class="body fi" style="margin-top:20px;max-width:520px;">실무 프로젝트 2개 · 개인 프로젝트 1개 — 각 작업에서 만든 가장 중요한 결과만 모았어요. 카드를 클릭하면 해당 프로젝트로 이동해요.</div>
 
   <div class="hl-grid fi">
     <a href="#proj-a" class="hl-card">
@@ -529,16 +528,6 @@ footer{
         <div class="hl-stat-label">전체 설계 및 구현</div>
       </div>
       <div class="hl-desc">서브컬쳐 밀리터리 SF — 타이틀부터 전투 HUD까지 전체 UX·UI 직접 설계</div>
-      <div class="hl-arrow">View Project →</div>
-    </a>
-    <a href="#gogal" class="hl-card">
-      <div class="hl-badge">Personal B · 제작 중</div>
-      <div class="hl-title">고깔모자<br>아틀리에</div>
-      <div>
-        <div class="hl-stat">IP 재해석</div>
-        <div class="hl-stat-label">전체 설계 및 구현</div>
-      </div>
-      <div class="hl-desc">일본 애니메이션 IP 재해석 — 세계관·핵심 화면 컨셉 제안</div>
       <div class="hl-arrow">View Project →</div>
     </a>
   </div>
@@ -1132,105 +1121,9 @@ footer{
 
 </section>
 
-<!-- ════ 고깔모자 아틀리에 ════ -->
-<section id="gogal" style="background:var(--bg2);border-bottom:1px solid var(--b);">
-  <div class="sec" style="border:none;">
-    <div class="sec-num fi">06</div>
-    <div class="eyebrow fi">Personal Project B · 제작 중</div>
-    <div class="ph fi">
-      <div>
-        <div class="ph-title">고깔모자 아틀리에</div>
-        <div class="ph-sub">일본 애니메이션을 게임 IP로 해석 후 컨셉 제안</div>
-      </div>
-    </div>
-    <div class="hr" style="margin-bottom:40px;"></div>
-
-    <!-- 세계관 -->
-    <div class="hr" style="margin-bottom:32px;"></div>
-    <div class="fi" style="margin-bottom:24px;">
-      <div class="plabel" style="margin-bottom:12px;">Worldbuilding — 세계관</div>
-      <div class="pdesc" style="max-width:760px;">광대한 월드 자체가 게임의 주인공인 <strong style="color:var(--fw);">『원신』</strong>의 철학을 벤치마킹.</div>
-    </div>
-    <div class="fi" style="display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:40px;align-items:start;margin-bottom:48px;">
-      <div style="display:flex;flex-direction:column;gap:14px;">
-        <div class="plabel">Story</div>
-        <div class="pdesc"><strong style="color:var(--fw);">마법사로 태어나야 마법을 쓸 수 있는 세계.</strong> 하지만 사실은 누구나 특정 재료만 있다면 마법을 쓸 수 있었다. 평범한 소녀가 마법을 쓰는 방법을 알게 되고, 세상을 뒤바꿀 수 있는 싸움의 한복판에 서게 된다.</div>
-      </div>
-      <div style="display:flex;flex-direction:column;gap:8px;">
-        <div class="ditem"><div class="ditem-title">은엽수</div><div class="ditem-desc">마법의 잉크를 만드는 재료</div></div>
-        <div class="ditem"><div class="ditem-title">챙모자 군단</div><div class="ditem-desc">금지 마법을 사용하는 적</div></div>
-        <div class="ditem"><div class="ditem-title">‘마법을 그린다’</div><div class="ditem-desc">기록된 마법 진(陣)을 발동한다</div></div>
-      </div>
-      <div style="display:flex;flex-direction:column;gap:8px;">
-        <div class="ditem"><div class="ditem-title">KPI</div><div class="ditem-desc">세계관의 기억을 통해 유저를 지속적으로 돌아오게 만드는 것</div></div>
-        <div class="ditem"><div class="ditem-title">BM</div><div class="ditem-desc">월드 체류를 전제로 한 장기 라이브 서비스</div></div>
-        <div class="ditem"><div class="ditem-title">UX·UI 철학</div><div class="ditem-desc">세계관을 체감하도록 UI는 의도적으로 정리. 강조나 특정 감정을 유도하지 않고, 세계관에 거슬리지 않을 정도의 디자인. 필요할 때 UI를 제공.</div></div>
-      </div>
-    </div>
-
-    <!-- 주요 씬별 제안 -->
-    <div class="hr" style="margin-bottom:32px;"></div>
-    <div class="fi">
-      <div class="plabel" style="margin-bottom:6px;">Scene Proposals — 주요 씬별 제안</div>
-      <div class="pdesc" style="margin-bottom:24px;max-width:760px;">로그인부터 종료까지, 세계관을 체감시키는 씬별 UX 연출 제안.</div>
-      <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--b);">
-        <div style="background:var(--bg);padding:24px 26px;display:flex;flex-direction:column;gap:9px;">
-          <div style="font-size:9px;color:var(--red);font-family:var(--mono);letter-spacing:0.1em;">01</div>
-          <div style="font-size:14px;font-weight:700;color:var(--fw);">로그인 · 시작화면</div>
-          <div style="font-size:11px;color:var(--fs);line-height:1.8;">세계관 간접 소개 — “마법이 깨어난다”는 생성 논리</div>
-        </div>
-        <div style="background:var(--bg);padding:24px 26px;display:flex;flex-direction:column;gap:9px;">
-          <div style="font-size:9px;color:var(--red);font-family:var(--mono);letter-spacing:0.1em;">02</div>
-          <div style="font-size:14px;font-weight:700;color:var(--fw);">탐험</div>
-          <div style="font-size:11px;color:var(--fs);line-height:1.8;">최소 HUD로 환경 몰입 · 조용한 탐험 · 진(陣) 흔적 발견 — 계속 걷고 싶은 감정 자극</div>
-        </div>
-        <div style="background:var(--bg);padding:24px 26px;display:flex;flex-direction:column;gap:9px;">
-          <div style="font-size:9px;color:var(--red);font-family:var(--mono);letter-spacing:0.1em;">03</div>
-          <div style="font-size:14px;font-weight:700;color:var(--fw);">전투 진입</div>
-          <div style="font-size:11px;color:var(--fs);line-height:1.8;">탐험 → 액션 전환. 진 활성화 · 전투 HUD 생성 · 화면 긴장감 조성</div>
-        </div>
-        <div style="background:var(--bg);padding:24px 26px;display:flex;flex-direction:column;gap:9px;">
-          <div style="font-size:9px;color:var(--red);font-family:var(--mono);letter-spacing:0.1em;">04</div>
-          <div style="font-size:14px;font-weight:700;color:var(--fw);">전투</div>
-          <div style="font-size:11px;color:var(--fs);line-height:1.8;">잉크 소비 · HUD 반응 · 진 활성화 등 시각 피드백 중심. 진 슬롯이 활성화되며 조용한 세계가 살아나는 대비감</div>
-        </div>
-        <div style="background:var(--bg);padding:24px 26px;display:flex;flex-direction:column;gap:9px;">
-          <div style="font-size:9px;color:var(--red);font-family:var(--mono);letter-spacing:0.1em;">05</div>
-          <div style="font-size:14px;font-weight:700;color:var(--fw);">마도서</div>
-          <div style="font-size:11px;color:var(--fs);line-height:1.8;">기록 · 진 저장 · 잉크 상태 · 탐험 메모 · 페이지 인터랙션 — 마법사의 기록장</div>
-        </div>
-        <div style="background:var(--bg);padding:24px 26px;display:flex;flex-direction:column;gap:9px;">
-          <div style="font-size:9px;color:var(--red);font-family:var(--mono);letter-spacing:0.1em;">06</div>
-          <div style="font-size:14px;font-weight:700;color:var(--fw);">종료</div>
-          <div style="font-size:11px;color:var(--fs);line-height:1.8;">마법진이 서서히 사라지며 화면이 만화처럼 전환. “오늘의 기록이 남겨졌습니다” — 마도서가 천천히 닫히며 종료</div>
-        </div>
-      </div>
-    </div>
-
-    <!-- 제안 개요 + 컬러 + 핵심 화면 (하단) -->
-    <div class="hr" style="margin-bottom:40px;"></div>
-    <div class="p2 fi" style="margin-bottom:8px;align-items:start;">
-      <div style="position:sticky;top:68px;display:flex;flex-direction:column;gap:14px;">
-        <div class="plabel">Overview</div>
-        <div class="pdesc"><strong style="color:var(--fw);">일본 애니메이션을 게임 IP로 해석</strong>한 뒤 새로운 세계관으로 재구성하는 컨셉 제안.</div>
-        <div class="ditem"><div class="ditem-title">제안 범위</div><div class="ditem-desc">IP 해석 · 세계관 적용 포인트 · UX·UI 철학</div></div>
-        <div class="ditem"><div class="ditem-title">도입부 연출</div><div class="ditem-desc">애니메이션 오프닝과 게임에 적용된 세계관을 설명할 수 있게 제작</div></div>
-        <div class="ditem"><div class="ditem-title">현재 상황</div><div class="ditem-desc">컨셉 제안 및 핵심 화면 설계 중</div></div>
-        <!-- 컬러 시스템(고깔): 미확정 → 숨김. 확정되면 이 자리에 복원 -->
-      </div>
-      <div style="display:flex;flex-direction:column;gap:14px;">
-        <div><div class="img16 ec-home-swap"><img src="image/gogal_title.jpg" alt="타이틀"><img src="image/gogal_title_hover.png" alt="타이틀 호버" class="ec-home-hover" onerror="this.style.display='none'"><div class="img16-cap">타이틀 · 호버 시 변경</div></div><div style="font-size:8px;color:var(--fh);text-align:center;margin-top:6px;">01 · 타이틀 <span style="opacity:0.55;">(호버)</span></div></div>
-        <div><div class="img16"><img src="image/gogal_startani.gif" alt="스타트 애니메이션"><div class="img16-cap">스타트 애니메이션</div></div><div style="font-size:8px;color:var(--red);text-align:center;margin-top:6px;">02 · 스타트 애니메이션 (GIF)</div></div>
-        <div><div class="img16 ec-home-swap"><img src="image/gogal-starmenu1.png" alt="메인 메뉴"><img src="image/gogal-starmenu2.jpg" alt="메인 메뉴 호버" class="ec-home-hover" onerror="this.style.display='none'"><div class="img16-cap">메인 메뉴 · 호버 시 변경</div></div><div style="font-size:8px;color:var(--fh);text-align:center;margin-top:6px;">03 · 메인 메뉴 <span style="opacity:0.55;">(호버)</span></div></div>
-        <div><div class="img16 ec-home-swap"><img src="image/gogal_main.png" alt="탐험"><img src="image/gogal_mainhover.png" alt="탐험 호버" class="ec-home-hover" onerror="this.style.display='none'"><div class="img16-cap">탐험 · 호버 시 변경</div></div><div style="font-size:8px;color:var(--fh);text-align:center;margin-top:6px;">04 · 탐험 <span style="opacity:0.55;">(호버)</span></div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- ════ 시대로그 ════ -->
 <section id="sidaelog" class="sec">
-  <div class="sec-num fi">07</div>
+  <div class="sec-num fi">06</div>
   <div class="eyebrow fi">시대log — Insight Source</div>
   <div class="disp fi" style="font-size:72px;">나는 게임을<br>이렇게 읽는다</div>
   <div class="sl-grid fi">
